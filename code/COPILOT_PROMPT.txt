@@ -1,0 +1,69 @@
+required structure:
+Hybrid_Last_Mile_Logistics_Simulation/
+│
+├── report/
+│   └── Final_Report.docx (or .pdf)
+│
+├── src/
+│   ├── simulation.py
+│   ├── data_generator.py
+│   ├── metrics.py
+│   └── plots.py
+│
+├── outputs/
+│   ├── results_table.csv
+│   └── results_chart.png
+│
+├── PROJECT_OVERVIEW_AND_PLAN.md
+├── COPILOT_PROMPT.txt
+└── README.md
+
+
+You are assisting with an academic assignment titled:
+"Hybrid Simulation of Urban Last-Mile Logistics under Peak Demand"
+
+GOAL:
+Build a small hybrid simulation prototype using Python that combines:
+1) Discrete Event Simulation (DES)
+2) Agent-Based Modelling (ABM)
+
+REQUIREMENTS:
+- Model a city logistics system with:
+  - 1 warehouse
+  - 2 micro-hubs
+  - 15 customers
+  - 4 delivery vehicles
+- Orders flow from warehouse to micro-hubs to customers
+- Vehicles have limited capacity
+- Two scenarios:
+  A) Normal day
+  B) Peak day (+75% orders)
+
+IMPLEMENTATION DETAILS:
+- Use SimPy for event scheduling
+- Vehicles should act as agents that:
+  - Pick up orders
+  - Deliver until capacity is reached
+- Generate synthetic order arrival times
+- Track delivery time per order
+
+OUTPUT METRICS:
+- Average delivery time
+- Orders delivered per vehicle
+- Percentage of delayed orders (> predefined threshold)
+
+FILES TO CREATE:
+- simulation.py → main simulation logic
+- data_generator.py → synthetic data creation
+- metrics.py → metric calculation
+- plots.py → bar chart visualisation
+- README.md → instructions to run the simulation
+
+STYLE:
+- Clean, commented, academic-friendly Python code
+- Simple logic preferred over realism
+- No external APIs or real maps
+
+IMPORTANT:
+The code must be small, readable, and runnable locally.
+Focus on clarity and correctness, not scale.

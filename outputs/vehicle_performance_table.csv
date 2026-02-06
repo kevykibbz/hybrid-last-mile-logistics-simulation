@@ -1,0 +1,6 @@
+Vehicle ID,Orders (Normal Day),Orders (Peak Day)
+VEH-1,3,4
+VEH-2,3,4
+VEH-3,3,3
+VEH-4,3,2
+TOTAL,12,13

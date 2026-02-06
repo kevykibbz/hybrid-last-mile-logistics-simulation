@@ -1,0 +1,7 @@
+Metric,Normal Day,Peak Day
+Total Orders,60,105
+Completed Orders,12,13
+Completion Rate (%),20,12.4
+Average Delivery Time (hours),4.63,4.67
+Delayed Orders (%),100,100
+Total Vehicles,4,4
